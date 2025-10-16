@@ -1,0 +1,17 @@
+c2fd9d6f2519185c717c8245c5c3746f *DESCRIPTION
+127527abf3e2dee958d2bbfdf7cfa3bf *NAMESPACE
+8d47228dda20b4f35a146cd24ffcd975 *R/RcppExports.R
+2d881a65d096204624ba2358d1b778ee *R/rcpp.R
+86324d84ad96be1c598a2df275068b24 *R/sensitivityIxJ.R
+347d49fb5ea392218fce3780e5788348 *man/estimate_tables.Rd
+6b0e233cc37b52ffd3b62b619b91da82 *man/exact.general.sen.IxJ.Rd
+6c18a7cdbed06ef73d7e82b5fa60862b *man/exact.score.sen.IxJ.Rd
+2b83f2d881eaa7853518a760193158c9 *man/generic.I.by.J.sensitivity.point.probability.Rd
+a8ce3deed953f891638a25767eaf7bf1 *man/norm.score.sen.IxJ.Rd
+c3b70710ea66b8510f671695317fa745 *man/norm_single_u_allocation_p_value.Rd
+4cf38c434b079cca5787fac7e4dff117 *man/possible.table.Rd
+cee03c044275a84238dbdb23e02aff47 *man/sampling.general.sen.IxJ.Rd
+177038c1ecbb018fdc7e7910ac38c414 *man/sampling.score.sen.IxJ.Rd
+ef7f1dd9749af76abd7bbb5676ea6060 *src/RcppExports.cpp
+b0d08333ac372fba981c58e30b701b6f *src/SIS_methods.cpp
+4d561e43bb8fdd6fe6f961dc14a1cf10 *src/sensitivityIxJ.cpp
